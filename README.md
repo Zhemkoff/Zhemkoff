@@ -1,6 +1,6 @@
 Hi, I'm Alex 👋
 
-Junior ML / MLOps Engineer** — Python · Airflow · FastAPI · Docker · PostgreSQL
+Junior ML / MLOps Engineer — Python · Airflow · FastAPI · Docker · PostgreSQL
 
 I build end-to-end ML pipelines, from data ingestion to deployment. My background in
 economics and quantitative trading gives me a strong edge on financial and market-data problems.
